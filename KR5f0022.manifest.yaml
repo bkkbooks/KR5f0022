@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR5f0022/v1
+canonical_location: https://kanripo.org/bkk/KR5f0022/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 橐籥子
+  identifiers:
+    alt_id:
+    - DZ1188
+    - JY219
+  date: '2015-08-29 02:25:14.591170'
+  source:
+    repository: kanripo
+    path: KR5f0022
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: CK-KZ
+  label: 【重刊道藏輯要】
+- short: CK-KZ-jye
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: YP-C
+  label: 【原版道藏輯要】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5f0022_000.yaml, hash: 'sha256:5b5294c2b0c141460a4bcb83054107ecf4af0814fc53b2934b00133123b8edaa'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5f0022_000.markers.yaml, hash: 'sha256:0bc7d9b02777a6cfc09b1496208fbfae4dcaf23aa142cc255baff99fa348b4ab'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5f0022_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 1961
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:1c173dc47e90f6d700dd4963e8c7f8e1a9a7d33c2f8802115a19a1af6c2da1d4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

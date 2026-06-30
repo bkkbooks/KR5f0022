@@ -1,0 +1,79 @@
+canonical_identifier: bkk:krp/KR5f0022/CK-KZ-jye/v1
+canonical_location: https://kanripo.org/bkk/KR5f0022/CK-KZ-jye/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 橐籥子
+  date: '2015-08-29 02:25:14.591170'
+  source:
+    repository: kanripo
+    path: KR5f0022
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: CK-KZ-jye
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5f0022_000-CK-KZ-jye.yaml, hash: 'sha256:b5f422b156d062fcb4866a7ba1cebaf4094f80ded7a8673e1adf956552b9b66e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5f0022_000-CK-KZ-jye.markers.yaml, hash: 'sha256:430f583458bf0c7f5bbc3017ef238b45e9428065d5508ba7ab3f7f62f0415543'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5f0022_CK-KZ-jye_000-h2
+    span:
+    - body
+    - 0
+    - 820
+  label: 三道明眞反本第一
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5f0022_CK-KZ-jye_000-h3
+    span:
+    - body
+    - 820
+    - 1396
+  label: 五行建位泉石第二
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5f0022_CK-KZ-jye_000-h4
+    span:
+    - body
+    - 1396
+    - 1684
+  label: 八卦繫象指明第三
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5f0022_CK-KZ-jye_000-h5
+    span:
+    - body
+    - 1684
+    - 1783
+  label: 四序剛柔成嵗第四
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5f0022_CK-KZ-jye_000-h6
+    span:
+    - body
+    - 1783
+    - 1914
+  label: 九一道備無爲第五
+  type: section
+  level: 2
+hash: sha256:41e789b652e867b45941e6edc16fffd7c8b6e95d3034d925b10fced827d67546

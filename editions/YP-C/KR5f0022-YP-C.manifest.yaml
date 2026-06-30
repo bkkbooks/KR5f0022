@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5f0022/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5f0022/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 橐籥子
+  date: '2015-08-29 02:25:14.591170'
+  source:
+    repository: kanripo
+    path: KR5f0022
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5f0022_000-YP-C.yaml, hash: 'sha256:bbbdad367686443bcc2f93c22da08a2af0f510e4af375c7ceeb05f26fbde1334'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5f0022_000-YP-C.markers.yaml, hash: 'sha256:5a97c8183c3b5370cd9b06b304ad4b4dc42fdc505b22cbdcf91916226e7d141c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5f0022_YP-C_18maoji-05-0118a
+    span:
+    - body
+    - 0
+    - 1954
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:59291d9c6c28ff8e6ee19655a92745d2627f48ae678cf22060d2739ce266038a
